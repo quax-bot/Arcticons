@@ -67852,6 +67852,7 @@
 	<item component="ComponentInfo{fr.tisseo.android/fr.tisseo.android.activity.SplashScreenActivity}" drawable="tisseo"/>
 	<item component="ComponentInfo{fr.tisseo.android/fr.tisseo.android.activity.splashscreen.SplashScreenActivity}" drawable="tisseo"/>
 	<item component="ComponentInfo{fr.tisseo.android/fr.tisseo.android.activity.home.HomeActivity}" drawable="tisseo"/>
+	<item component="ComponentInfo{fr.tisseo.android/fr.tisseo.android.activity.home.DefaultLauncherAlias}" drawable="tisseo"/>
 
 	<!-- Titan War -->
 	<item component="ComponentInfo{com.termggb.ouzhou/com.q1.ext.Q1UnityActivity}" drawable="titan_war"/>
@@ -76955,6 +76956,9 @@
 
 	<!-- Whisper -->
 	<item component="ComponentInfo{org.woheller69.whisper/com.whispertflite.DownloadActivity}" drawable="record_you"/>
+
+	<!-- White Noise -->
+	<item component="ComponentInfo{com.amikulich.whitenoise/com.amikulich.whitenoise.MainActivity}" drawable="white_noise"/>
 
 	<!-- White Risk -->
 	<item component="ComponentInfo{ch.slf.whiteriskmobile/ch.slf.whiteriskmobile.components.main.MainActivity}" drawable="white_risk"/>
